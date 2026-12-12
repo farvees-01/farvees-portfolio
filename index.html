@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Farvees Ahamed | Full-stack web developer and UI/UX designer</title>
+<meta name="claude:search" content="Personal portfolio website of Farvees Ahamed, a full-stack web developer, UI/UX designer and graphic designer from Trincomalee, Sri Lanka. Sections for experience, projects, skills, education and contact. Clean one-page layout with light and dark themes, similar to a developer portfolio template.">
+<meta name="description" content="Farvees Ahamed, full-stack web developer and UI/UX designer from Sri Lanka. Projects, skills and contact details.">
+<style>
+:root{
+  --bg:#f7f7f4;--surface:#ffffff;--ink:#14161a;--muted:#5b6270;--line:#e3e4df;--accent:#2a4fb8;--accent-ink:#ffffff;--chip:#eef1fb;
+  --maxw:1040px;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#0e1014;--surface:#161921;--ink:#eceff4;--muted:#9aa3b2;--line:#262b36;--accent:#86a6ff;--accent-ink:#0e1014;--chip:#1c2233;color-scheme:dark}
+}
+:root[data-theme="dark"]{--bg:#0e1014;--surface:#161921;--ink:#eceff4;--muted:#9aa3b2;--line:#262b36;--accent:#86a6ff;--accent-ink:#0e1014;--chip:#1c2233;color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 72px)}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+a{color:inherit}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 22px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:11;background:var(--bg);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:16px}
+.brand{font-weight:700;text-decoration:none;letter-spacing:-.01em}
+nav{display:flex;gap:6px;overflow-x:auto}
+nav a{text-decoration:none;color:var(--muted);font-size:14px;padding:6px 10px;border-radius:8px;white-space:nowrap}
+nav a:hover{color:var(--ink);background:var(--chip)}
+section{padding:72px 0 8px}
+.eyebrow{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);font-weight:600;margin:0 0 10px}
+h1{font-size:clamp(40px,8vw,76px);line-height:1.02;letter-spacing:-.035em;margin:0 0 20px}
+h2{font-size:clamp(26px,4vw,34px);letter-spacing:-.02em;margin:0 0 28px}
+h3{font-size:18px;margin:0 0 4px;letter-spacing:-.01em}
+p{margin:0 0 14px}
+.hero{padding-top:64px;display:grid;grid-template-columns:1fr;gap:36px;align-items:center}
+@media(min-width:820px){.hero{grid-template-columns:1.5fr 1fr}}
+.lede{font-size:clamp(18px,2.4vw,22px);color:var(--muted);max-width:34em}
+.avatar{aspect-ratio:1/1;max-width:340px;width:100%;border-radius:28px;background:linear-gradient(145deg,var(--accent),#6d4bd1);display:grid;place-items:center;color:var(--accent-ink);font-size:clamp(80px,14vw,120px);font-weight:700;letter-spacing:-.05em;justify-self:center}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 22px}
+.btn{display:inline-block;padding:12px 20px;border-radius:12px;text-decoration:none;font-weight:600;font-size:15px;border:1px solid var(--line);background:var(--surface)}
+.btn.primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.facts{display:flex;flex-wrap:wrap;gap:8px 18px;color:var(--muted);font-size:14px;margin:0;padding:0;list-style:none}
+.facts li::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--accent);margin-right:8px;vertical-align:middle}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:24px}
+.grid{display:grid;gap:18px;grid-template-columns:1fr}
+@media(min-width:760px){.grid.two{grid-template-columns:1fr 1fr}}
+.meta{color:var(--muted);font-size:14px;margin:0 0 12px}
+ul.tight{margin:0;padding-left:18px}
+ul.tight li{margin-bottom:6px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 0;padding:0;list-style:none}
+.tags li{background:var(--chip);color:var(--accent);font-size:12.5px;font-weight:600;padding:4px 10px;border-radius:999px}
+.tl{border-left:2px solid var(--line);padding-left:22px;display:grid;gap:20px}
+.tl .card{position:relative}
+.tl .card::before{content:"";position:absolute;left:-30px;top:30px;width:12px;height:12px;border-radius:50%;background:var(--accent);border:3px solid var(--bg)}
+.project .link{display:inline-block;margin-top:14px;font-weight:600;color:var(--accent);text-decoration:none}
+.project .link:hover{text-decoration:underline}
+.skills dt{font-weight:600;margin-bottom:4px}
+.skills dd{margin:0 0 4px;color:var(--muted);font-size:15px}
+.contact{text-align:center;padding:36px 22px}
+.contact h2{margin-bottom:12px}
+.contact p{color:var(--muted);max-width:34em;margin:0 auto 22px}
+.contact .btns{justify-content:center;margin:0 0 18px}
+footer{margin-top:72px;border-top:1px solid var(--line);padding:26px 0 34px;color:var(--muted);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+@media(max-width:560px){nav a:nth-child(n+5){display:none}}
+</style>
+</head>
+<body id="top">
+<header><div class="wrap">
+  <a class="brand" href="#top">Farvees Ahamed</a>
+  <nav aria-label="Main">
+    <a href="#experience">Experience</a><a href="#work">Work</a><a href="#skills">Skills</a><a href="#background">Background</a><a href="#contact">Contact</a>
+  </nav>
+</div></header>
+
+<main class="wrap">
+  <section class="hero" style="padding-top:64px">
+    <div>
+      <p class="eyebrow">Web developer · UI/UX · Graphic design</p>
+      <h1>Farvees Ahamed.</h1>
+      <p class="lede">I build full-stack web applications, design interfaces in Figma and create graphics and Tamil–English translations. Based in Trincomalee, Sri Lanka.</p>
+      <div class="btns">
+        <a class="btn primary" href="#work">See my work</a>
+        <a class="btn" href="#contact">Get in touch</a>
+      </div>
+      <ul class="facts">
+        <li>BSc (Hons) Industrial IT, graduating 2027</li>
+        <li>Uva Wellassa University</li>
+        <li>Tamil, English, Sinhala</li>
+      </ul>
+    </div>
+    <div class="avatar" aria-hidden="true">FA</div>
+  </section>
+
+  <section id="experience">
+    <p class="eyebrow">Experience</p>
+    <h2>What I do</h2>
+    <div class="tl">
+      <article class="card">
+        <h3>Graphic Designer</h3>
+        <p class="meta">Self-employed · 2019 – present</p>
+        <ul class="tight">
+          <li>Create social media posts, promotional posters, banners and digital designs using Canva.</li>
+          <li>Design graphics to different requirements, with suitable layouts, colour combinations and typography.</li>
+          <li>Prepare digital design material for social media and promotion.</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h3>Tamil–English Translator</h3>
+        <p class="meta">Self-employed · 2019 – present</p>
+        <ul class="tight">
+          <li>Translate written content between Tamil and English while keeping the original meaning.</li>
+          <li>Prepare clear, accurate translations of documents and general content.</li>
+          <li>Review every translation for grammar, spelling and readability.</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section id="work">
+    <p class="eyebrow">Work</p>
+    <h2>Things I have built</h2>
+    <div class="grid two">
+      <article class="card project">
+        <h3>Lanka Super</h3>
+        <p class="meta">Smart grocery delivery system · University group project</p>
+        <p>A full grocery delivery platform with 100+ products in 11 categories, weight-based ordering with live pricing, an AI budget assistant, live map delivery tracking, OTP-secured delivery confirmation and role-based access for customers, delivery partners and admins.</p>
+        <ul class="tags"><li>Next.js</li><li>TypeScript</li><li>Prisma</li><li>PostgreSQL</li><li>NextAuth</li><li>Leaflet.js</li><li>Tailwind CSS</li></ul>
+        <a class="link" href="https://lanka-super.vercel.app" target="_blank" rel="noopener">Visit live site →</a>
+      </article>
+      <article class="card project">
+        <h3>Rapid Routes</h3>
+        <p class="meta">Multi-store food delivery web application</p>
+        <p>Separate Customer, Store Management and Admin interfaces, with food browsing, cart, checkout, order processing and tracking, CRUD for food and categories, and automated order emails through PHPMailer. Uses password hashing, role-based access and database transactions.</p>
+        <ul class="tags"><li>PHP</li><li>MySQL</li><li>PDO</li><li>PHPMailer</li><li>JavaScript</li></ul>
+      </article>
+      <article class="card project">
+        <h3>Hotel Booking Management System</h3>
+        <p class="meta">Full-stack web application</p>
+        <p>Customers browse rooms, check availability and reserve; admins manage rooms, bookings, statuses and reports. Includes booking validation, date checks and automatic cost calculation in a responsive interface.</p>
+        <ul class="tags"><li>PHP</li><li>MySQL</li><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+      </article>
+      <article class="card project">
+        <h3>Food Shop Process Analysis</h3>
+        <p class="meta">Business process case study · Uva Wellassa University</p>
+        <p>Analysed a small food shop's processes (planning and preparation, orders and sales, purchasing and inventory, leftover food), mapped them as As-Is BPMN diagrams and proposed improvements for wastage, sales tracking and profitability.</p>
+        <ul class="tags"><li>BPMN 2.0</li><li>Draw.io</li><li>BPM</li></ul>
+      </article>
+      <article class="card project" style="grid-column:1/-1">
+        <h3>Final-year research</h3>
+        <p class="meta">Structure-aware AI-based natural language description generation from BPMN models · In progress</p>
+        <p>Group research project at Uva Wellassa University.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="skills">
+    <p class="eyebrow">Skills</p>
+    <h2>Tools I use</h2>
+    <dl class="skills card grid two" style="margin:0">
+      <div><dt>Languages</dt><dd>JavaScript, TypeScript, PHP, HTML, CSS, SQL</dd></div>
+      <div><dt>Frameworks</dt><dd>Next.js, React, Tailwind CSS, Bootstrap, NextAuth, Leaflet.js, PHPMailer</dd></div>
+      <div><dt>Data</dt><dd>PostgreSQL, Supabase, Prisma ORM, MySQL, Neon, PDO</dd></div>
+      <div><dt>CMS and e-commerce</dt><dd>WordPress, Elementor, WooCommerce</dd></div>
+      <div><dt>UI/UX</dt><dd>Figma, Figma Sites, wireframing, prototyping, design systems, responsive design</dd></div>
+      <div><dt>Shipping and testing</dt><dd>Vercel, Netlify, Hostinger, Cloudflare, Git and GitHub, responsive testing, UI QA</dd></div>
+      <div><dt>Marketing and creative</dt><dd>Meta Ads, Meta Pixel and catalogues, social media management, Canva, CapCut</dd></div>
+      <div><dt>AI</dt><dd>Prompt writing, AI-assisted content</dd></div>
+    </dl>
+  </section>
+
+  <section id="background">
+    <p class="eyebrow">Background</p>
+    <h2>Education and activities</h2>
+    <div class="grid two">
+      <div class="card">
+        <h3>BSc (Hons) in Industrial Information Technology</h3>
+        <p class="meta">Uva Wellassa University of Sri Lanka · Expected 2027</p>
+        <h3 style="margin-top:18px">G.C.E. Advanced Level</h3>
+        <p class="meta" style="margin:0">T/Kin/Mullipothana Centre College</p>
+      </div>
+      <div class="card">
+        <h3>Certificates</h3>
+        <ul class="tight" style="margin-top:8px">
+          <li>SEO Principles: An Essential Guide for Beginners, Semrush Academy</li>
+          <li>Career Catalyst 2.0: CV Excellence, Interview Skills and Professional Branding, Uva Wellassa University with Virtusa</li>
+        </ul>
+      </div>
+      <div class="card" style="grid-column:1/-1">
+        <h3>Leadership and activities</h3>
+        <ul class="tight" style="margin-top:8px">
+          <li>Secretary, Mullipothana Youngsters Development Association</li>
+          <li>Social Media Manager, Undergraduate Association Mullipothana</li>
+          <li>Prefect, T/Kin/Mullipothana Centre College</li>
+          <li>Sinhala/English-to-Tamil translation</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="card contact">
+      <p class="eyebrow">Contact</p>
+      <h2>Need a website, a design or a translation?</h2>
+      <p>I am open to projects, freelance work and part-time roles. Email is the best way to reach me.</p>
+      <div class="btns">
+        <a class="btn primary" href="mailto:nfarvees21@gmail.com">Send an email</a>
+        <a class="btn" href="https://www.linkedin.com/in/n-farvees-83278230a" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://github.com/farvees-01" target="_blank" rel="noopener">GitHub</a>
+      </div>
+      <p style="margin:0;font-size:14px">nfarvees21@gmail.com · <a href="tel:+94769601863">+94 76 960 1863</a></p>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">
+  <span>© 2026 Farvees Ahamed, Trincomalee, Sri Lanka</span>
+  <a href="#top">Back to top ↑</a>
+</div></footer>
+</body>
+</html>
